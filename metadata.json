@@ -1,0 +1,7 @@
+{
+  "name": "khaatma-e-Ghurbat - Artisanal Jewelry",
+  "description": "An elegant, handmade jewelry store featuring a Gemini-powered personal stylist for curated fashion advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
